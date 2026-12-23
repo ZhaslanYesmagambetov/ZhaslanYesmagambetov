@@ -27,7 +27,7 @@ IT-специалист из Костаная (Казахстан). В осно�
 
 ### 📊 Статистика GitHub
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZhaslanYesmagambetov&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ZhaslanYesmagambetov&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 ---
